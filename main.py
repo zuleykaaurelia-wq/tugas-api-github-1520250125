@@ -32,3 +32,29 @@ def tampilkan_profil(data):
     print(f"Followers      : {data['followers']}")
     print(f"Following      : {data['following']}")
     print(f"Tanggal Dibuat : {data['created_at']}")
+
+
+
+# Program Utama
+print("===== GITHUB PROFILE VIEWER =====")
+
+username = input("Masukkan username GitHub: ")
+
+data_user = ambil_user(username)
+
+if data_user is None:
+    print("User GitHub tidak ditemukan.")
+else:
+    tampilkan_profil(data_user)
+
+    data_repo = ambil_repo(username)
+
+    if data_repo is not None:
+        print("\n===== DAFTAR REPOSITORY =====")
+
+        for repo in data_repo[:5]:
+            print(f"Nama Repository : {repo['name']}")
+            print(f"Bahasa          : {repo['language']}")
+            print("-" * 35)
+    else:
+        print("Gagal mengambil data repository.")
