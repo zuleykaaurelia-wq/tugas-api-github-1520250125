@@ -48,7 +48,8 @@ python main.py
 ```
 
 ## Screenshot Hasil Program
-Screenshot hasil program akan ditambahkan setelah pengujian program.
+Berikut merupakan hasil pengujian program GitHub Profile Viewer:
+![Hasil Program](hasil_program.png)
 
 ## Riwayat Commit
 Riwayat commit akan ditambahkan setelah pemeriksaan menggunakan git log --oneline.
