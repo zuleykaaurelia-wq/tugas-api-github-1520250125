@@ -52,4 +52,15 @@ Berikut merupakan hasil pengujian program GitHub Profile Viewer:
 ![Hasil Program](hasil_program.png)
 
 ## Riwayat Commit
-Riwayat commit akan ditambahkan setelah pemeriksaan menggunakan git log --oneline.
+Berikut adalah riwayat perubahan program yang telah dilakukan:
+| No | Pesan Commit |
+|---|---|
+| 1 | Initial commit |
+| 2 | Tambah fungsi ambil_user |
+| 3 | Tambah fungsi ambil_repo |
+| 4 | Tambah fungsi tampilkan_profil |
+| 5 | Tambah program utama dan daftar repository |
+| 6 | Tambah file gitignore |
+| 7 | Lengkapi dokumentasi README |
+| 8 | Menambahkan screenshot hasil program |
+| 9 | Update README.md |
